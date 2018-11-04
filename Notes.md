@@ -8,3 +8,5 @@ Notes syntax:
    * Displays all current notes
 * remove
    * Removes the note in index `index` (from the third parameter)
+
+[Return home](Home)
