@@ -56,3 +56,5 @@ end
 ## Using Dynastore
 
 Using Dynastore is easy.  All it is is a table, so you can just add things to the table as needed, or remove them.  Dynastore is automatically saved to a file after each module is run, so even after a restart the data is available.
+---------
+[Return home](Home)
